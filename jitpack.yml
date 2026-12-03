@@ -1,0 +1,9 @@
+jdk:
+  - openjdk17
+
+before_install:
+  - chmod +x gradlew
+  - sdkmanager "platforms;android-37.0" "build-tools;36.0.0"
+
+install:
+  - ./gradlew :sdk:publishReleasePublicationToMavenLocal
