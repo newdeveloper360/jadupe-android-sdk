@@ -38,4 +38,5 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+    implementation("com.github.newdeveloper360:jadupe-android-sdk:1.0.0")
 }
